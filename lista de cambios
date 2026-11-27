@@ -1,0 +1,13 @@
++roles
+
+se cambiaron algunos roles de los administradores y los usuarios el guardia pasa a ser  un un usuario normal: el ya no puede ver la tabla
+"ya no existe el super admin"
+
++Cambio con la tabla de pove
+
+onexionbd.php: ahora apunta a la base camazotz.
+tabla_negra.php: muestra la tabla con mejor formato, agrega el aviso cuando está vacía y permite agregar, editar y eliminar visitantes. También quité el enlace roto a lista_normal.php.conexionbd.php: ahora apunta a la base camazotz.
+
++ tabla de sergio 
+
+en su tabla ahora habra un boton donde diga "listaa negra" ahi se supone que te tiene que enviar a la ista negra
