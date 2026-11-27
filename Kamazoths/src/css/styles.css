@@ -1,0 +1,15 @@
+#contenedorform {
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+#titulo {
+  margin: 0;
+  text-align: center;
+}
+
+#among {
+  margin-right: 99px;
+  margin-top: 1px;
+}
